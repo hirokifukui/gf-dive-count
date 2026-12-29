@@ -1,0 +1,14 @@
+Limits for the next 18 m dive (min, incl. descent)
+  none, GF 90                51.33
+  A, 60 min, GF 70           29.02
+  B, 60 min, GF 60           23.67
+  B, 60 min, GF 70           31.15
+  A, 120 min, GF 70          32.17
+  B, 120 min, GF 60          24.10
+  B's second dive, GF 70     31.22
+GF on surfacing: A 0.885; B 0.613, 0.620
+After 60 min: A >= B in 16 of 16 compartments
+After 120 min: A >= B in 16 of 16 compartments
+Test cases: DCS disallowed (of 8), no-DCS allowed (of 8)
+  90/70/60  (6, 1)
+  constant 60 (7, 1)
